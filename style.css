@@ -416,3 +416,15 @@ h3{font-size:1.15rem}
 @keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* Left / right slide reveals */
+html,body{overflow-x:clip}
+@media (prefers-reduced-motion:no-preference){
+  .motion [data-reveal][data-dir=left].in{animation:slideL .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms) backwards}
+  .motion [data-reveal][data-dir=right].in{animation:slideR .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms) backwards}
+  .cover>div>*{animation-name:slideL}
+  .portrait-wrap{animation:slideR 1s cubic-bezier(.2,.7,.2,1) .15s both}
+}
+@keyframes slideL{from{opacity:0;transform:translateX(-48px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@media (max-width:600px){@keyframes slideL{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}@keyframes slideR{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}}

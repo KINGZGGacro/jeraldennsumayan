@@ -17,5 +17,11 @@
   const io = new IntersectionObserver(entries => entries.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  // Left/right slides: text columns come from the left, visuals and right columns from the right,
+  // and cards in a row alternate.
+  const dir = (sel, d) => document.querySelectorAll(sel).forEach(el => { if (el.dataset.reveal !== undefined) el.dataset.dir = d; });
+  dir('.section-head, .project .p-info, .split > .section-head, .timeline, .checks li', 'left');
+  dir('.project .p-visual, .split > :not(.section-head)', 'right');
+  document.querySelectorAll('.grid, .steps, .proof').forEach(g => [...g.children].forEach((c, i) => { if (c.dataset.reveal !== undefined) c.dataset.dir = i % 2 ? 'right' : 'left'; }));
   els.forEach(el => io.observe(el));
 })();
