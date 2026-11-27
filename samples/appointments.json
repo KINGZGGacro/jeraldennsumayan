@@ -1,0 +1,14 @@
+[
+ ["Maria Santos","2026-11-30","08:30","Chest X-ray","Dr. Andrea Lim","Completed","2026-12-07","Results forwarded to physician"],
+ ["Jose Reyes","2026-11-30","10:00","ECG","Dr. Paolo Ramos","Completed","","Normal sinus rhythm per report"],
+ ["Ana Cruz","2026-11-30","13:30","Pelvic ultrasound","Dr. Carla Reyes","Confirmed","","Full bladder prep reminded"],
+ ["Liam Garcia","2026-12-01","09:00","Consultation","Dr. Paolo Ramos","Rescheduled","2026-12-03","Patient request"],
+ ["Grace Tan","2026-12-01","11:00","Mammogram","Dr. Carla Reyes","Confirmed","","No deodorant on exam day"],
+ ["Rafael Mendoza","2026-12-01","14:00","Knee X-ray","Dr. Andrea Lim","No-show","2026-12-04","Call and send reminder"],
+ ["Kristine Villanueva","2026-12-02","08:00","CBC","Dr. Paolo Ramos","Pending","","Awaiting confirmation"],
+ ["Mark Bautista","2026-12-02","10:30","Abdominal ultrasound","Dr. Carla Reyes","Confirmed","","NPO 8 hours before"],
+ ["Sofia Navarro","2026-12-02","15:00","Follow-up for HTN","Dr. Paolo Ramos","Pending","2026-12-16","Bring BP log"],
+ ["Daniel Aquino","2026-12-03","09:30","Chest X-ray","Dr. Andrea Lim","Cancelled","","Patient rebooked elsewhere"],
+ ["Bea Castillo","2026-12-03","13:00","Prenatal check-up","Dr. Carla Reyes","Confirmed","2026-12-31","Second trimester"],
+ ["Miguel Torres","2026-12-04","10:00","Spine X-ray","Dr. Andrea Lim","Pending","","Needs referral copy"]
+]

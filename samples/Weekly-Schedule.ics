@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jeraldenn Sumayan//Portfolio Sample//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Sample Clinic Weekly Schedule
+X-WR-TIMEZONE:Asia/Manila
+BEGIN:VTIMEZONE
+TZID:Asia/Manila
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:PST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:js-sample-0@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261130T080000
+DTEND;TZID=Asia/Manila:20261130T090000
+SUMMARY:Admin: Inbox review + appointment confirmations
+DESCRIPTION:Confirm today's patients by SMS/email. Flag any reschedules. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-1@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261130T090000
+DTEND;TZID=Asia/Manila:20261130T120000
+SUMMARY:Clinic hours: Patient appointments (Radiology)
+DESCRIPTION:See the Appointment Tracker for the patient list. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-2@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261130T150000
+DTEND;TZID=Asia/Manila:20261130T153000
+SUMMARY:Admin: Update appointment tracker
+DESCRIPTION:Update statuses and follow-up dates. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-3@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261201T080000
+DTEND;TZID=Asia/Manila:20261201T083000
+SUMMARY:Admin: Inbox review + reminders
+DESCRIPTION:Send reminders for tomorrow's appointments. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-4@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261201T100000
+DTEND;TZID=Asia/Manila:20261201T110000
+SUMMARY:Meeting: Weekly team huddle
+DESCRIPTION:Agenda: no-shows\, schedule changes\, supplies. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-5@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261201T130000
+DTEND;TZID=Asia/Manila:20261201T160000
+SUMMARY:Clinic hours: Patient appointments (OB-GYN\, Ultrasound)
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-6@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261202T080000
+DTEND;TZID=Asia/Manila:20261202T083000
+SUMMARY:Admin: Inbox review + reminders
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-7@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261202T090000
+DTEND;TZID=Asia/Manila:20261202T120000
+SUMMARY:Clinic hours: Patient appointments (General Medicine)
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-8@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261202T140000
+DTEND;TZID=Asia/Manila:20261202T150000
+SUMMARY:Admin: Patient follow-up calls
+DESCRIPTION:Contact patients with follow-ups due within 2 days. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-9@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261203T080000
+DTEND;TZID=Asia/Manila:20261203T083000
+SUMMARY:Admin: Inbox review + reminders
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-10@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261203T090000
+DTEND;TZID=Asia/Manila:20261203T100000
+SUMMARY:Admin: File and document organization
+DESCRIPTION:Rename and file scanned forms in Google Drive. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-11@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261203T140000
+DTEND;TZID=Asia/Manila:20261203T143000
+SUMMARY:Meeting: Supplier call
+DESCRIPTION:Confirm Friday delivery. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-12@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261204T080000
+DTEND;TZID=Asia/Manila:20261204T083000
+SUMMARY:Admin: Inbox review + reminders
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-13@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261204T090000
+DTEND;TZID=Asia/Manila:20261204T120000
+SUMMARY:Clinic hours: Patient appointments (Radiology)
+DESCRIPTION:Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:js-sample-14@portfolio.local
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Asia/Manila:20261204T160000
+DTEND;TZID=Asia/Manila:20261204T170000
+SUMMARY:Admin: Weekly report
+DESCRIPTION:Summary: appointments\, no-shows\, follow-ups due next week. Portfolio sample. Fictional data only.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
