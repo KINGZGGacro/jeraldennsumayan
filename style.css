@@ -394,3 +394,25 @@ h3{font-size:1.15rem}
   .rule code{background:var(--bg)}
 }
 @media (prefers-color-scheme:dark){.fi path[fill="#0b2a3c"]{fill:#6a9bb3}}
+
+/* ===== Motion: calm entrance + scroll reveal ===== */
+@media (prefers-reduced-motion:no-preference){
+  .cover>div>*,.portrait-wrap{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .cover .eyebrow{animation-delay:.05s}.cover h1{animation-delay:.12s}.cover .lead{animation-delay:.22s}
+  .cover .cta{animation-delay:.32s}.cover .creds{animation-delay:.42s}
+  .portrait-wrap{animation:reveal 1s cubic-bezier(.2,.7,.2,1) .15s both}
+  .motion [data-reveal]:not(.in){opacity:0}
+  .motion [data-reveal].in{animation:rise .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms) backwards}
+  .card,.steps li,.proof div,.drive-list li,.rec,.task,.mail{transition:transform .25s ease,box-shadow .25s ease,background-color .2s}
+  .card:hover,.steps li:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(11,42,60,.35)}
+  .rec:hover,.mail:hover{transform:translateX(3px)}
+  .eyebrow::before{transform-origin:left;animation:line .9s cubic-bezier(.2,.7,.2,1) both}
+  .tool-dialog[open]{animation:pop .25s cubic-bezier(.2,.7,.2,1)}
+  .tool-dialog[open]::backdrop{animation:fade .25s ease}
+  .counts b{transition:color .3s}
+}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes reveal{from{opacity:0;transform:scale(.97);clip-path:inset(8% 0 0 0 round 10px)}to{opacity:1;transform:none;clip-path:inset(0 round 10px)}}
+@keyframes line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
